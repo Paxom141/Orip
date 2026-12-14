@@ -14,10 +14,10 @@ spec:
     spec:
       containers:
         - name: fastapi-onnx-container
-          # Локальный образ, загруженный в minikube через `minikube image load`.
-          # В промышленном варианте здесь указывается образ из Docker Hub:
-          # paxom141/iris_api_service:<github.sha>
-          image: iris_api_service:v1.0
+          # Образ опубликован CI-пайплайном в Docker Hub.
+          # Локально он также загружен в minikube через `minikube image load`,
+          # поэтому IfNotPresent позволяет запускаться без повторного pull.
+          image: paxom141/iris_api_service:v1.0
           imagePullPolicy: IfNotPresent
           env:
             # Чтобы print() из lifespan сразу попадал в `kubectl logs`
