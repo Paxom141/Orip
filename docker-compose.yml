@@ -1,0 +1,8 @@
+version: "3.8"
+services:
+  iris-api:
+    build: .
+    container_name: iris_prod_service
+    ports:
+      - "8000:8000"
+    restart: always
