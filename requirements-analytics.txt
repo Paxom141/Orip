@@ -1,0 +1,6 @@
+# Зависимости для скрипта аудита дрейфа (drift_detector.py).
+# Вынесены отдельно от requirements.txt, чтобы не утяжелять Docker-образ инференс-сервиса.
+# ВАЖНО: Evidently 0.7.x несовместим с pandas 3.x (ImportError: infer_dtype_from_object),
+# поэтому pandas зафиксирован на ветке 2.x.
+evidently==0.7.23
+pandas==2.3.3
