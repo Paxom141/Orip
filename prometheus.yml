@@ -1,0 +1,9 @@
+global:
+  scrape_interval: 15s      # Периодичность опроса таргетов по умолчанию
+  evaluation_interval: 15s  # Периодичность проверки правил алертинга
+
+scrape_configs:
+  - job_name: 'fastapi-ml-service'
+    metrics_path: '/metrics'  # Эндпоинт из Задания 1
+    static_configs:
+      - targets: ['iris-api:8000']  # Имя сервиса и порт внутри сети Docker Compose
