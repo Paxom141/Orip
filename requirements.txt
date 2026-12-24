@@ -5,3 +5,7 @@ numpy==2.5.4
 pydantic==2.14.1
 prometheus_client==0.26.0
 locust==2.48.0
+
+# Lab 5 (stage 2.1): Streamlit UI and OpenAI-compatible client for local Ollama
+streamlit==1.69.0
+openai==3.76.1
